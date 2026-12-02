@@ -1,46 +1,49 @@
 # Mobile Store UI
 
-A Flutter UI prototype for a mobile phone shopping application.
+A responsive **Flutter** UI prototype for a mobile phone shopping application built with **Dart** and **Material Design**.
+
+---
 
 ## About
 
-Mobile Store is a simple shopping application UI built with Flutter and Dart.
+**Mobile Store** is a shopping application UI prototype built with **Flutter** and **Dart** that demonstrates core e-commerce screens and user flows, including browsing mobile phones, viewing product details, adding items to a shopping cart, managing cart items, and confirming a purchase.
 
-The application provides a basic shopping experience where users can browse mobile phones, view product details, add products to a shopping cart, and manage cart items.
+This project focuses on UI design, responsive layouts, screen navigation, and basic interactive state—without a real authentication system, backend service, or payment gateway.
 
-This project focuses on UI design, screen navigation, and basic user interactions. It does not include a real authentication system, backend integration, or actual payment processing.
-
-## Features
-- Login and Registration screens.
-- Responsive layouts for different screen sizes.
-- Display mobile phone products.
-- View product details.
-- Add products to the shopping cart.
-- View cart items.
-- Remove products from the cart.
-- Purchase confirmation interface.
+---
 
 ## Screenshots
 
-### Login Screen
+| Login Screen | Product Listing | Shopping Cart |
+| :---: | :---: | :---: |
+| <img src="screenshots/login_01.jpg" width="180" alt="Login Screen" /> | <img src="screenshots/ProductPhone_02.jpg" width="180" alt="Product Listing" /> | <img src="screenshots/cardPhone_03.jpg" width="180" alt="Shopping Cart" /> |
 
-![Login Screen](screenshots/login_01.jpg)
+---
 
-### Product Listing
+## Features
 
-![Product Listing](screenshots/ProductPhone_02.jpg)
+- Login and registration screens.
+- Responsive layouts adaptable to different screen sizes.
+- Mobile phone product catalog display.
+- Product details view.
+- Add items to the shopping cart.
+- View and manage shopping cart items.
+- Remove products from the cart.
+- Purchase confirmation screen.
 
-### Shopping Cart
-
-![Shopping Cart](screenshots/cardPhone_03.jpg)
+---
 
 ## Technologies Used
-- Flutter
-- Dart
-- Material Design
+
+- **Flutter**
+- **Dart**
+- **Material Design**
+
+---
 
 ## Project Structure
 
+```text
 myapplogin/
 ├── lib/
 │   └── ...
@@ -52,8 +55,10 @@ myapplogin/
 ├── ios/
 ├── pubspec.yaml
 └── README.md
+```
+
+---
 
 ## Project Status
-UI Prototype – Frontend Only.
 
-This project was created for practicing Flutter UI development and building responsive mobile application interfaces.
+**UI Prototype – Frontend Only.** Built to practice Flutter UI composition, responsive layouts, and mobile shopping flows.
